@@ -1,0 +1,22 @@
+{
+  "name": "ai-visibility-mcp",
+  "version": "0.1.0",
+  "description": "MCP server to audit and improve a website's visibility to AI crawlers and answer engines: robots.txt / llms.txt checks, Cloudflare AI-bot-block audits, and llms.txt generation.",
+  "bin": {
+    "ai-visibility-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc && chmod +x dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.15.7",
+    "typescript": "^5.5.2"
+  },
+  "type": "module",
+  "license": "MIT"
+}
